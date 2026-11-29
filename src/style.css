@@ -336,7 +336,11 @@
     gap: 28px 26px;
   }
   .exhibit {
-    display: block;
+    /* a <button> centres its content vertically, which pushed cards with shorter
+       captions down so neighbouring screenshots didn't line up: stack from the top */
+    display: flex;
+    flex-direction: column;
+    align-self: start;
     text-align: left;
     background: none;
     border: none;
