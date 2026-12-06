@@ -16,6 +16,8 @@
       "type": "image/png",
       "sizes": "512x512"
     }
-  ]
-} 
-
+  ],
+  "name": "International Monetary Fund (IMF) Case Study Portfolio",
+  "short_name": "IMF",
+  "description": "UI development for IMFintranet: adapting a complex enterprise design system onto the International Monetary Fund's global staff intranet."
+}
